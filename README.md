@@ -15,8 +15,8 @@ Group Members
 
 Files in this Project
 
-- `Assignment2.cpp`
-    
+ `Assignment2.cpp`
+  Assignment2.exe
   This is our main C++ source file with all the classes and the `main()` test program.
 
 1. Account
